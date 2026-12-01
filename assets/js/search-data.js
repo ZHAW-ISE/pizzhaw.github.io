@@ -316,6 +316,11 @@ ninja.data = [{
           description: "Level Up Your Cyber Skills. Join Our Lunchtime Hacking Bootcamps!",
           section: "News",handler: () => {
               window.location.href = "/news/2026-30-09-HackingBootCamp-Fall26/";
+            },},{id: "news-impressions-pizza-hacking-night-fall-2026-edition",
+          title: 'Impressions Pizza Hacking Night - Fall 2026 Edition',
+          description: "On November 27th, 2026, the University of Applied Sciences in Winterthur hosted the Autumn edition of the Pizza Hacking Night. It was a lively evening, bringing together 35 participants for delicious pizza and a series of exciting hacking challenges. Our sponsor, goSecurity AG, gave a talk with real stories of clients who thought they were secure but were compromised in under four hours. The students showed impressive determination. Even when a challenge seemed impossible, they kept trying new approaches, and many stayed late to capture just one more flag. Students and professionals alike got the chance to connect, learn from each other and work together in a relaxed, friendly atmosphere.",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-11-27-Impressions-PHN-Fall26/";
             },},{
         id: 'social-discord',
         title: 'Discord',
