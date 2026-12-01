@@ -22,7 +22,6 @@ A big thank you to [goSecurity AG](https://www.gosecurity.ch/) and the [ZHAW Ins
 
 Thanks to everyone who came and made it a night full of flags, pizza and late-night breakthroughs. We look forward to seeing you again, and hopefully some new faces too, at our next Pizza Hacking Night in spring 2027.
 
-
 {% include figure.liquid loading="eager" path="assets/img/news/2026-27-11-PHN-Fall26-Impressions/rankings.png"
 class="img-fluid rounded z-depth-1" max_width="500px" zoomable=true%}
 
@@ -34,4 +33,3 @@ class="img-fluid rounded z-depth-1" max_width="500px" zoomable=true%}
 
 {% include figure.liquid loading="eager" path="assets/img/news/2026-27-11-PHN-Fall26-Impressions/group.jpg"
 class="img-fluid rounded z-depth-1" max_width="500px" zoomable=true%}
-
